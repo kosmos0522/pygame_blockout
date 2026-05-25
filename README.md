@@ -19,3 +19,8 @@ PythonとPygameで制作したブロック崩しゲームです。
 
 ```bash
 python block_game.py
+
+## 今後追加したい機能
+
+スコア表示機能
+ゲームオーバー処理
